@@ -1,0 +1,4 @@
+# Runtime dependencies: none, the package uses the Python standard library.
+# pytest runs the test suite, ruff is the linter used by CI and by the local check.
+pytest>=8.0
+ruff>=0.6
